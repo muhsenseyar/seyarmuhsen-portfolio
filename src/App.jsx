@@ -306,9 +306,9 @@ function HomePage() {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <h4 className="font-semibold">Bachelor's of Computer Science</h4>
+                    <h4 className="font-semibold">Bachelor of Science in Computer Science</h4>
                     <p className="text-sm text-muted-foreground">The University of Texas at Dallas</p>
-                    <p className="text-sm text-muted-foreground">Expected Graduation: May 2026</p>
+                    <p className="text-sm text-muted-foreground">July 2023 - May 2026</p>
                   </div>
                   <div>
                     <h4 className="font-semibold">Associates of Science</h4>
@@ -326,27 +326,70 @@ function HomePage() {
                     Experience
                   </CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
+                <CardContent className="space-y-6">
+                  {/* Prototype - Hardware Specialist */}
                   <div>
-                    <h4 className="font-semibold">Customer Care Center Specialist</h4>
-                    <p className="text-sm text-muted-foreground">State Farm | June 2022 - August 2023</p>
+                    <h4 className="font-semibold">
+                      Hardware Specialist
+                    </h4>
+                    <p className="text-sm text-muted-foreground">
+                      Prototype: IT | [Promotion Month] 2026 - Present
+                    </p>
                     <ul className="text-sm text-muted-foreground mt-2 space-y-1">
-                      <li>• Achieved 95% first-call resolution rate</li>
-                      <li>• Managed multiple customer accounts and complex issues</li>
-                      <li>• Utilized CRM tools and proprietary systems</li>
+                      <li>• Provision and deploy client endpoints using ImmyBot and automated deployment workflows</li>
+                      <li>• Perform Windows 11 installations, imaging, software deployment, and endpoint configuration</li>
+                      <li>• Configure and troubleshoot deployment settings across Active Directory and Microsoft Entra ID environments</li>
+                      <li>• Manage hardware requests, equipment preparation, and deployments across multiple client environments</li>
                     </ul>
                   </div>
+
+                  {/* Prototype - Tier 1 */}
                   <div>
-                    <h4 className="font-semibold">Front End Associate</h4>
-                    <p className="text-sm text-muted-foreground">Walmart | May 2021 - June 2022</p>
+                    <h4 className="font-semibold">
+                      IT Support Specialist - Tier 1
+                    </h4>
+                    <p className="text-sm text-muted-foreground">
+                      Prototype: IT | June 2026 - [Promotion Month] 2026
+                    </p>
                     <ul className="text-sm text-muted-foreground mt-2 space-y-1">
-                      <li>• Provided customer service in fast-paced retail environment</li>
-                      <li>• Collaborated with backend departments for inventory support</li>
+                      <li>• Troubleshot endpoints, servers, and business applications across multiple client environments</li>
+                      <li>• Administered Active Directory, Microsoft Entra ID, and Microsoft 365 services</li>
+                      <li>• Supported physical and virtual infrastructure using Hyper-V, VMware, and Azure</li>
+                      <li>• Managed user accounts, permissions, email services, and endpoint security platforms</li>
+                    </ul>
+                  </div>
+
+                  {/* State Farm */}
+                  <div>
+                    <h4 className="font-semibold">
+                      Customer Care Center Specialist
+                    </h4>
+                    <p className="text-sm text-muted-foreground">
+                      State Farm | June 2022 - August 2023
+                    </p>
+                    <ul className="text-sm text-muted-foreground mt-2 space-y-1">
+                      <li>• Achieved a 95% first-call resolution rate</li>
+                      <li>• Managed customer accounts and resolved complex billing and policy issues</li>
+                      <li>• Utilized CRM tools and proprietary systems to document and manage customer interactions</li>
+                    </ul>
+                  </div>
+
+                  {/* Walmart */}
+                  <div>
+                    <h4 className="font-semibold">
+                      Front End Associate
+                    </h4>
+                    <p className="text-sm text-muted-foreground">
+                      Walmart | May 2021 - June 2022
+                    </p>
+                    <ul className="text-sm text-muted-foreground mt-2 space-y-1">
+                      <li>• Provided customer service in a fast-paced retail environment</li>
+                      <li>• Collaborated with backend departments to support daily operations and inventory needs</li>
                     </ul>
                   </div>
                 </CardContent>
               </Card>
-            </div>
+
 
             {/* PDF Embed */}
             <div>
