@@ -6,7 +6,7 @@ import { Badge } from '@/components/ui/badge.jsx'
 import { Moon, Sun, ArrowUp, Mail, Phone, MapPin, ExternalLink, Github, Linkedin, Download, Server, Network, Code, Database, Shield, Monitor } from 'lucide-react'
 import ProjectDetail from './components/ProjectDetail.jsx'
 import './App.css'
-import resumePDF from './assets/November2025SeyarMuhsenResume.pdf'
+import resumePDF from './assets/2026SeyarMuhsenResume.pdf'
 
 function HomePage() {
   const [darkMode, setDarkMode] = useState(true)
@@ -38,24 +38,32 @@ function HomePage() {
   }
 
   const skills = [
+    { name: 'Desktop Support', category: 'IT Support & Endpoint Management' },
+    { name: 'Endpoint Provisioning', category: 'IT Support & Endpoint Management' },
+    { name: 'AutoTask', category: 'IT Support & Endpoint Management' },
+    { name: 'Active Directory', category: 'Systems & Administration' },
+    { name: 'Entra ID', category: 'Systems & Administration' },
+    { name: 'Windows Server', category: 'Systems & Administration' },
+    { name: 'Microsoft 365', category: 'Systems & Administration' },
+    { name: 'Hyper-V', category: 'Systems & Administration' },
+    { name: 'Linux', category: 'Systems & Administration' },
+    { name: 'TCP/IP', category: 'Networking' },
+    { name: 'DNS', category: 'Networking' },
+    { name: 'DHCP', category: 'Networking' },
+    { name: 'Cisco Meraki', category: 'Networking' },
     { name: 'Java', category: 'Programming' },
     { name: 'Python', category: 'Programming' },
     { name: 'C/C++', category: 'Programming' },
     { name: 'HTML/CSS', category: 'Web' },
     { name: 'JavaScript', category: 'Web' },
-    { name: 'React Native', category: 'Web' },
     { name: 'Git', category: 'Tools' },
     { name: 'Visual Studio Code', category: 'Tools' },
-    { name: 'Microsoft Office', category: 'Productivity' },
-    { name: 'Google Suite', category: 'Productivity' },
-    { name: 'ChatGPT', category: 'AI Tools' },
-    { name: 'Gemini', category: 'AI Tools' },
   ]
 
   const certifications = [
-    { name: 'CompTIA A+', status: 'In Progress', date: 'November 2025', icon: <Monitor className="w-5 h-5" /> },
-    { name: 'CompTIA Network+', status: 'Planned', date: 'TBD', icon: <Network className="w-5 h-5" /> },
-    { name: 'Future Certifications', status: 'Planned', date: 'TBD', icon: <Shield className="w-5 h-5" /> }
+    { name: 'CompTIA A+', status: 'In Progress', date: 'In Preparation', icon: <Monitor className="w-5 h-5" /> },
+    { name: 'CompTIA Network+', status: 'Planned', date: 'Future Goal', icon: <Network className="w-5 h-5" /> },
+    { name: 'Future Certifications', status: 'Planned', date: 'Future Goal', icon: <Shield className="w-5 h-5" /> }
   ]
 
   const projects = [
@@ -115,11 +123,12 @@ function HomePage() {
               Seyar Muhsen
             </h1>
             <p className="text-xl sm:text-2xl text-muted-foreground mb-4">
-              Computer Science Student & Aspiring IT Professional
+              IT Professional | Systems & Infrastructure
             </p>
             <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Transitioning from Computer Science to IT infrastructure, with a passion for homelab projects, 
-              networking, and system administration. Currently pursuing CompTIA certifications.
+              Computer Science graduate with hands-on experience in IT support, 
+              endpoint deployment, and systems administration. Interested in building, 
+              maintaining, and improving reliable IT environments.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-primary hover:bg-primary/90">
@@ -147,13 +156,16 @@ function HomePage() {
             <div>
               <h3 className="text-xl font-semibold mb-4">Background</h3>
               <p className="text-muted-foreground mb-6">
-                I'm a Computer Science student at The University of Texas at Dallas 
-                expected to graduate in May 2026. My journey has taken me from customer service 
-                roles to pursuing a technical career in IT infrastructure and system administration.
+                I'm a Computer Science graduate from The University of Texas at Dallas with professional experience
+                in IT support, endpoint deployment, and systems administration. My path into IT has given me the opportunity 
+                to work across a variety of client environments, supporting users, managing infrastructure, and 
+                troubleshooting hardware and software issues.
               </p>
               <p className="text-muted-foreground mb-6">
-                With experience in database systems, computer architecture, and data structures, 
-                I'm now focusing on practical IT skills through homelab projects and industry certifications.
+                My experience includes Windows endpoint provisioning and imaging, Active Directory and Microsoft Entra ID 
+                administration, Microsoft365, virtualization, and automated deployment workflows using ImmyBot. I'm 
+                particularly interested in IT infrastructure, systems administration, endpoint management, and building 
+                reliable technical environments.
               </p>
             </div>
             <div>
@@ -161,19 +173,19 @@ function HomePage() {
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
                   <Server className="w-5 h-5 text-primary" />
-                  <span>Building and managing homelab infrastructure</span>
+                  <span>IT Infrastructure & Systems Administration</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Network className="w-5 h-5 text-primary" />
-                  <span>Pursuing CompTIA Network+ certification</span>
+                  <span>Networking & Network Infrastructure</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Database className="w-5 h-5 text-primary" />
-                  <span>Learning system administration and virtualization</span>
+                  <span>Endpoint Deployment & Virtualization</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Shield className="w-5 h-5 text-primary" />
-                  <span>Exploring cybersecurity best practices</span>
+                  <span>IT Security & Endpoint Protections</span>
                 </div>
               </div>
             </div>
