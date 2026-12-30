@@ -333,7 +333,7 @@ function HomePage() {
                       Hardware Specialist
                     </h4>
                     <p className="text-sm text-muted-foreground">
-                      Prototype: IT | [Promotion Month] 2026 - Present
+                      Prototype: IT | October 2026 - Present
                     </p>
                     <ul className="text-sm text-muted-foreground mt-2 space-y-1">
                       <li>• Provision and deploy client endpoints using ImmyBot and automated deployment workflows</li>
@@ -349,7 +349,7 @@ function HomePage() {
                       IT Support Specialist - Tier 1
                     </h4>
                     <p className="text-sm text-muted-foreground">
-                      Prototype: IT | June 2026 - [Promotion Month] 2026
+                      Prototype: IT | June 2026 - October 2026
                     </p>
                     <ul className="text-sm text-muted-foreground mt-2 space-y-1">
                       <li>• Troubleshot endpoints, servers, and business applications across multiple client environments</li>
