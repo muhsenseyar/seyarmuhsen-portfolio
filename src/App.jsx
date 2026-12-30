@@ -390,6 +390,7 @@ function HomePage() {
                 </CardContent>
               </Card>
 
+            </div>
 
             {/* PDF Embed */}
             <div>
